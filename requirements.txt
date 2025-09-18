@@ -1,0 +1,12 @@
+streamlit
+transformers
+torch
+pypdf2
+pytesseract
+Pillow
+opencv-python-headless
+deep-translator
+gTTS
+
+pymongo
+python-docx
